@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel>
 <title>Dot Daily</title><link>https://github.com/KostinKD/kindle-feed</link><description>Подборка для чтения на Kindle</description><language>ru</language>
+<item><title>Тест 03 — Как компьютер видит судоку</title><link>https://github.com/opencv/opencv/blob/4.x/samples/data/sudoku.png</link><guid isPermaLink="false">dot-test-03</guid><pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+<media:thumbnail url="https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/sudoku.png" /><media:content url="https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/sudoku.png" medium="image" type="image/png" />
+<description><![CDATA[<p>Рассмотри снимок. Обрати внимание на освещение бумаги и угол, под которым снята сетка.</p><img src="https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/sudoku.png" alt="Сетка судоку" /><p><i>Фото из набора примеров OpenCV.</i></p><p>Если сравнивать яркость всех точек с одним порогом, тень на бумаге может превратиться в сплошное чёрное пятно. Адаптивная бинаризация сравнивает каждую точку с её окружением. Так проще отделить цифры от фона и на свету, и в тени.</p><p>Для проверки кеша отключи Wi-Fi, закрой статью и открой её снова. Сетка должна остаться видимой.</p>]]></description></item>
 <item><title>Тест 01 — Kindle получил выпуск</title><link>https://github.com/KostinKD/kindle-feed</link><guid isPermaLink="false">dot-test-01</guid><pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
 <description><![CDATA[<p>Если видишь этот текст, QuickRSS загрузил выпуск с GitHub и правильно показал кириллицу.</p><p><b>Проверка офлайн.</b> Вернись к списку, отключи Wi-Fi и открой вторую карточку. В конце будет контрольное слово.</p>]]></description></item>
 <item><title>Тест 02 — Как проверить движение персонажа</title><link>https://github.com/KostinKD/kindle-feed/blob/master/feed.xml</link><guid isPermaLink="false">dot-test-02</guid><pubDate>Wed, 16 Dec 2026 15:59:00 GMT</pubDate>
