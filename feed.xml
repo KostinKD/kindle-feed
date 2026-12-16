@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Dot Daily</title><link>https://github.com/KostinKD/kindle-feed</link><description>Подборка для чтения на Kindle</description><language>ru</language>
+<item><title>Тест 01 — Kindle получил выпуск</title><link>https://github.com/KostinKD/kindle-feed</link><guid isPermaLink="false">dot-test-01</guid><pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+<description><![CDATA[<p>Если видишь этот текст, QuickRSS загрузил выпуск с GitHub и правильно показал кириллицу.</p><p><b>Проверка офлайн.</b> Вернись к списку, отключи Wi-Fi и открой вторую карточку. В конце будет контрольное слово.</p>]]></description></item>
+<item><title>Тест 02 — Как проверить движение персонажа</title><link>https://github.com/KostinKD/kindle-feed/blob/master/feed.xml</link><guid isPermaLink="false">dot-test-02</guid><pubDate>Wed, 16 Dec 2026 15:59:00 GMT</pubDate>
+<description><![CDATA[<p>Для короткого теста анимации поставь на серой площадке три метки. Разгони персонажа, на второй метке резко смени направление, на третьей отпусти управление.</p><p>Запиши два прохода с одинаковой камерой. В первом смотри на стопы при торможении. Во втором проверь, когда корпус начинает разворот относительно ввода. Так проще отличить скольжение стоп от запаздывания реакции.</p><p>Контрольное слово — <b>маяк</b>.</p>]]></description></item>
+</channel></rss>
